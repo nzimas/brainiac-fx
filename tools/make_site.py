@@ -15,7 +15,7 @@ DESC = 'BRAINIAC FX: turns the Behringer BRAINS Eurorack module into an effects 
 SCRIPTS = {'index.html': '<script type="module" src="js/demo.js?v=%s"></script>', 'install.html': '<script type="module" src="js/install.js?v=%s"></script>\n<script src="js/donate-nudge.js" defer data-for="#install" data-name="BRAINIAC FX"></script>'}
 def read(p): return open(os.path.join(ROOT, p), encoding='utf-8').read()
 def stamp(p): return hashlib.sha256(open(os.path.join(ROOT, 'docs', p), 'rb').read()).hexdigest()[:10]
-def donate(c): return '''<form class="donate %s" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+def donate(c): return '''<form class="donate %s" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank" rel="noopener">
       <input type="hidden" name="cmd" value="_xclick">
       <input type="hidden" name="business" value="nzimas.lv@gmail.com">
       <input type="hidden" name="item_name" value="Support BRAINIAC FX">
