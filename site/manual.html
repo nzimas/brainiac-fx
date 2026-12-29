@@ -1,0 +1,53 @@
+<h1>Manual</h1>
+<h2>Connecting</h2>
+<table><tr><td>MODEL</td><td>The sound goes in here. It is the only audio input.</td></tr>
+<tr><td>OUT 1, OUT 2</td><td>The sound comes out here. The chain is mono, the same on both. The reverb is stereo: left on OUT 1, right on OUT 2.</td></tr></table>
+<p>When the module starts, the canvas is empty and the reverb is at zero: you hear what goes in, as loud as it went in.</p>
+<h2>Tabs</h2>
+<p>A short press of the <b>left</b> button goes to the next tab. The lights under the screen show which one you are in.</p>
+<table><tr><th>Tab</th><th>Light, from the left</th><th>For</th></tr>
+<tr><td>CANVAS</td><td>First</td><td>Building the chain, and playing it</td></tr>
+<tr><td>BALANCE</td><td>Second</td><td>How much of each effect is heard</td></tr>
+<tr><td>REVERB</td><td>Third</td><td>The reverb after the chain</td></tr></table>
+<h2>CANVAS</h2>
+<table><tr><td>Hold left, click right</td><td>Adds an effect, drawn at random, never one that is already there. Keep holding and click again for more. After the
+  fourth, the next click empties the canvas.</td></tr>
+<tr><td>Right, short</td><td>New settings for every effect, and new things for the knobs to move. Effects, connections and balances stay.</td></tr>
+<tr><td>Right, held</td><td>New connections, after just over half a second. Everything else stays. It needs two effects or more.</td></tr>
+<tr><td>Large knobs</td><td>Each moves one to five settings, anywhere in the chain.</td></tr></table>
+<p>On the screen, the first effect is top left, the second top right, the third bottom left, the fourth bottom right. Sound comes in at the
+  left edge and leaves at the right. The dots run the way the sound goes. A box swells with its sound.</p>
+<h2>BALANCE</h2>
+<p>From left to right, the large knobs are effects one to four. At 0% you hear the sound as it reached the effect, at 100% only the
+  effect. Every effect starts at 50%.</p>
+<table><tr><th>TIMBRE</th><th>HARMONICS</th><th>FREQ</th><th>MORPH</th></tr><tr><td>Effect 1</td><td>Effect 2</td><td>Effect 3</td><td>Effect 4</td></tr></table>
+<h2>REVERB</h2>
+<table><tr><th>TIMBRE</th><th>HARMONICS</th><th>FREQ</th><th>MORPH</th></tr><tr><td>MIX</td><td>DECAY</td><td>DAMP</td><td>SIZE</td></tr></table>
+<p>The right button does nothing in BALANCE and REVERB.</p>
+<h2>Knobs never jump</h2>
+<p>The same knob does something else in each tab. A value stays where it was until you turn its knob, then moves with it and meets it at
+  either end.</p>
+<h2>Jacks</h2>
+<table><tr><td>MODEL</td><td>Audio input.</td></tr>
+<tr><td>TRIG</td><td>A clock, one pulse a beat, for the effects marked in the table below. Very fast or slow clocks are halved or doubled to fit.
+  With no clock, the chain draws its own tempo.</td></tr>
+<tr><td>V/OCT</td><td>Transposes the effects that have a pitch, marked in the table below.</td></tr>
+<tr><td>HARMONICS</td><td>Moves what the HARMONICS knob moves in CANVAS.</td></tr>
+<tr><td>TIMBRE, MORPH</td><td>Move what their knobs move in CANVAS. Their small knobs set how much: nothing at the centre, more to the right,
+  upside down to the left.</td></tr>
+<tr><td>LEVEL</td><td>The whole chain against the sound as it goes in. With no cable in it, all chain. It does not touch the reverb.</td></tr>
+<tr><td>FM</td><td>Does nothing, and neither does its small knob.</td></tr></table>
+<h2>Effects</h2>
+{TABLE}
+<h2>If the screen says HEAVY</h2>
+<p>The chain asked for more than the chip can give. The effects are first made lighter. If that is not enough, the heaviest is left
+  out and its box turns hollow. Press the right button, or add an effect, to bring it back.</p>
+<h2>Load test</h2>
+<p>Hold the <b>right</b> button while you switch the rack on, and let go at LOAD TEST. The module shows how hard each effect works its chip, then
+  the reverb. The right button goes to the next.</p>
+<h2>Good to know</h2>
+<ul>
+  <li>Nothing is saved when the rack is switched off.</li>
+  <li>MODEL was made for control voltages, not for sound. It loses some treble, about 7 dB at 10 kHz measured from OUT 1 to MODEL, and it has some hiss.</li>
+  <li>Very loud sounds overdrive MODEL. If it breaks up with an empty canvas, turn the source down.</li>
+</ul>

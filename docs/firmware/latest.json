@@ -1,0 +1,13 @@
+{
+ "build": 1,
+ "data": {
+  "file": "brainiac_fx_data.bin",
+  "size": 932632,
+  "sha256": "74140b8a0d04723fc36f78c0c957c06999c36c9f0e33c50b45410642f3c9677f"
+ },
+ "program": {
+  "file": "brainiac_fx.bin",
+  "size": 262208,
+  "sha256": "465d6770469ad452b34d4a284cd8adafe9e3f80b3a070303b7127bb8da36f4c5"
+ }
+}
